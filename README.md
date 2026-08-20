@@ -1,6 +1,4 @@
-Yes 😭 your current README has good content, but the sections are mixed together and there are a few **broken/duplicated profile links**. I'd structure it around **About → Current Focus → Connect → Tech Stack → GitHub Stats**.
 
-Since you're moving toward AI/ML, I'd also update your current focus from only Next.js to reflect **Python/NumPy/Pandas/ML** while keeping your web-dev background.
 
 <h1 align="center">Hi 👋, I'm Pranali Chobe</h1>
 

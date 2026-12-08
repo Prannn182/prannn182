@@ -23,28 +23,11 @@
 
 ---
 
-### 🚀 Projects & Technical Spotlight
-
-| Project | Tech Stack | Focus |
-| :--- | :--- | :--- |
-| **[Project Name 1](https://github.com/Prannn182)** | `React`, `Node.js` | Brief one-line description of what it does and its impact. |
-| **[Project Name 2](https://github.com/Prannn182)** | `Python`, `Pandas` | Brief one-line description of what it does and its impact. |
-| **[Project Name 3](https://github.com/Prannn182)** | `Next.js`, `MongoDB` | Brief one-line description of what it does and its impact. |
-
----
-
 ### 🎓 Education
 
 *   **BE Computer Engineering | Savitribai Phule Pune University**
     *   Focused on core computer engineering fundamentals, data structures, and software development.
 *   **Current Focus**: Python → NumPy → Pandas → Statistics → Scikit-learn → Machine Learning → Applied AI/ML Projects
-
----
-
-### 📜 Certifications
-
-*   **HackerRank Certified**: Problem Solving & Python proficiency.
-*   *(Add your certifications here — e.g., Coursera, Udemy, NPTEL courses.)*
 
 ---
 
